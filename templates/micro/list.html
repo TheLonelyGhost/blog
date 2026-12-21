@@ -24,7 +24,7 @@
 	</section>
 	<div class="content">
 		{{ page.content | safe }}
-		<p><small><a href="{{page.permalink | safe}}">{{macros::date(page_date=page.date)}}</a></small></p>
+		<p><small><a href="{{page.permalink | safe}}">{{<date page_date={page.date}/>}}</a></small></p>
 	</div>
 </article>
 {% endfor %}

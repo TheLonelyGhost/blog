@@ -18,10 +18,10 @@
 
 	<ul>
 		{% for page in section.pages %}
-		<li><a href="{{ page.permalink | safe }}">{{ page.title }}</a> <small>({{ macros::date(page_date=page.date, classes="relative") }})</small></li>
+		<li><a href="{{ page.permalink | safe }}">{{ page.title }}</a> <small>({{<date page_date={page.date} classes="relative"/>}})</small></li>
 		{% endfor %}
 	</ul>
 
-	{% include "bio.html" ignore missing %}
+	{% include "bio.html" %}
 </section>
 {% endblock content %}

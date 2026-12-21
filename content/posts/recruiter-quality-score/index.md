@@ -5,9 +5,12 @@ date: 2017-06-20T14:35:00-04:00
 in_search_index: false
 ---
 
-Although I know I'm incredibly fickle when it comes to who I'll work with when it comes to recruiting, the fact of the matter is that I value honest effort over the type to throw bodies at the wall. The shotgun approach is just lazy and rarely pans out. Here's my attempt at creating a rubric for my minimum barrier to responding.
+Although I know I'm incredibly fickle when it comes to who I'll work with when it comes to recruiting, the fact of the
+matter is that I value honest effort over the type to throw bodies at the wall. The shotgun approach is just lazy and
+rarely pans out. Here's my attempt at creating a rubric for my minimum barrier to responding.
 
-Please understand that I am a privileged person. I know that. My reactions based on this rubric will be skewed toward my particular context.
+Please understand that I am a privileged person. I know that. My reactions based on this rubric will be skewed toward my
+particular context.
 
 This is coming from someone who:
 

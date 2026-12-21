@@ -4,7 +4,7 @@
 <nav class="breadcrumb" aria-label="breadcrumbs">
 	<ol>
 		<li><a href="{{get_url(path="./micro") }}">Micro</a></li>
-		<li class="is-active"><a href="{{ page.permalink }}" aria-current="page">{{ macros::date(page_date=page.date) }}</a></li>
+		<li class="is-active"><a href="{{ page.permalink }}" aria-current="page">{{<date page_date={page.date}/>}}</a></li>
 	</ol>
 </nav>
 {% endblock breadcrumbs %}
@@ -24,7 +24,7 @@
 	</section>
 	<div class="content">
 		{{ page.content | safe }}
-		<p><small><a href="{{page.permalink | safe}}" aria-current="page">{{macros::date(page_date=page.date)}}</a></small></p>
+		<p><small><a href="{{page.permalink | safe}}" aria-current="page">{{<date page_date={page.date}/>}}</a></small></p>
 	</div>
 </article>
 {% endblock content %}

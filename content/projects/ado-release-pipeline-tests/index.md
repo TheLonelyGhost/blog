@@ -7,17 +7,20 @@ date = "2001-09-11T00:00:00Z"
 organization = "KAR Global"
 +++
 
-{% figure(url="./woman-computer-doodle.svg", alt="Woman computer doodle", width="10em") %}
+{% <figure url="./woman-computer-doodle.svg" alt="Woman computer doodle" width="10em"> %}
 (Credit: [Lukasz Adam](https://lukaszadam.com/illustrations))
-{% end %}
+{% </figure> %}
 
-Manage 10s or 100s of release pipelines uniformly using a data pipeline approach ("mutators"). Testing for uniformity of release pipelines in the areas which matter, as defined by the user in the tests, by using [PyTest].
+Manage 10s or 100s of release pipelines uniformly using a data pipeline approach ("mutators"). Testing for uniformity of
+release pipelines in the areas which matter, as defined by the user in the tests, by using [PyTest].
 
-Used during a migration of 93 discrete applications and libraries from Jenkins + (on-prem) VM deployment approach to use Azure Pipelines + (on-prem) Kubernetes. This ensured uniformity among all 93 applications while still allowing for unique patterns among a subset of applications.
+Used during a migration of 93 discrete applications and libraries from Jenkins + (on-prem) VM deployment approach to use
+Azure Pipelines + (on-prem) Kubernetes. This ensured uniformity among all 93 applications while still allowing for
+unique patterns among a subset of applications.
 
-{% figure(url="./azure-pipelines.png", alt="Azure Pipelines", width="40em") %}
+{% <figure url="./azure-pipelines.png" alt="Azure Pipelines" width="40em"> %}
 <em>(Credit: <a href="https://devblogs.microsoft.com/devops/automating-releases-in-github-through-azure-pipelines/" rel="nofollow">devblogs.microsoft.com</a>)</em>
-{% end %}
+{% </figure> %}
 
 [PyTest]: https://docs.pytest.org/en/latest/
 
@@ -29,12 +32,14 @@ Used during a migration of 93 discrete applications and libraries from Jenkins +
 
 ## Features
 
-- Mutators make surgical changes to each pipeline passed, getting latest copy at start and uploading changed copy at the end
+- Mutators make surgical changes to each pipeline passed, getting latest copy at start and uploading changed copy at the
+  end
 - Tests include business-specific requirements including, but not limited to:
   - Who is permitted to approve deployment to a given environment
   - Order in which to promote the build artifact to each environment
   - Details of each task in deploying to each environment (for uniformity)
-- Library of helper functions to make tests more readable (e.g., `is_bash_task()` compares GUID of task object with known GUID for Bash task)
+- Library of helper functions to make tests more readable (e.g., `is_bash_task()` compares GUID of task object with
+  known GUID for Bash task)
 
 ## Obstacles
 

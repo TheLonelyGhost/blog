@@ -1,0 +1,64 @@
+{%- component date(page_date, fmt = "%l:%M %p - %a, %-d %b %Y", classes = "") -%}
+<time {% if classes %}class="{{ classes }}" {% endif %}datetime="{{ page_date }}">{{ page_date | date(format=fmt) }}</time>
+{%- endcomponent date -%}
+
+{%- component toc(items, depth, heading = "h2") %}
+{%- if heading %}
+<section class="box toc">
+<{{heading}} class="toc-title">Contents</{{heading}}>
+{%- endif %}
+{% if items %}
+<ol>
+{%- for entry in items %}
+	<li>
+		<a href="{{ entry.permalink | safe }}">{{ entry.title }}</a>
+		{% if entry.children and depth > 1 -%}
+			{{<toc items={entry.children} depth={depth - 1} heading=""/>}}
+		{%- endif %}
+	</li>
+{%- endfor %}
+</ol>
+{% endif %}
+{% if heading %}
+</section>
+{% endif %}
+{%- endcomponent toc %}
+
+{#- page param passing escapes content; toc replacement is inlined in post/single.html -#}
+
+{%- component figure(url, alt = "", width = "", height = "", class = "") %}
+<figure class="image{% if class %} {{class}}{% endif %}">
+	<a href="{{url}}" aria-label="magnify" title="magnify" target="blank"><img{% if alt %} alt="{{alt}}"{% endif %} src="{{url}}"{% if width or height %} style="{% if width %}max-width:{{width}};width:100%;{% endif %}{% if height %}height:{{height}};{% endif %}overflow:hidden;"{% endif %} /></a>
+	{% if body %}<figcaption>
+		{{body | markdown(inline=true) | safe }}
+	</figcaption>{% else %}<br />{% endif %}
+</figure>
+{%- endcomponent figure %}
+
+{%- component tip(title = "TIP", href = "") %}
+<section class="tip message is-info">
+	<header class="message-header">
+		<p>{% if href %}<a name="{{href}}"></a>{% endif %}{{title}}</p>
+	</header>
+	<div class="message-body">
+		{{body | markdown | safe}}
+	</div>
+</section>
+{%- endcomponent tip %}
+
+{%- component example(title = "") %}
+<section class="example message is-dark">
+	<header class="message-header">
+		<p>Example{% if title %}: {{title}}{% endif %}</p>
+	</header>
+	<div class="message-body">
+		{{body | markdown | safe}}
+	</div>
+</section>
+{%- endcomponent example %}
+
+{%- component youtube_embed(video_id, title) %}
+<section class="youtube-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/{{ video_id }}" allowfullscreen title="{{ title }}"></iframe>
+</section>
+{%- endcomponent youtube_embed %}

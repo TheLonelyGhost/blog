@@ -7,15 +7,18 @@ date = "2001-09-11T00:00:00Z"
 organization = "Parkmobile"
 +++
 
-{% figure(url="./event-tickets.svg", width="30em", height="10em") %}
+{% <figure url="./event-tickets.svg" width="30em" height="10em"> %}
 (Credit: [Lukasz Adam](https://lukaszadam.com/illustrations))
-{% end %}
+{% </figure> %}
 
-A service for reserving paid parking spots for short-term, long-term, and event parking. It once housed a full application, including white-lable UI, REST API for third party integration, and payment processor. Later it downsized the responsibilities to just managing inventory (parking spot availability for given duration) and became the inventory management system for a global SOA.
+A service for reserving paid parking spots for short-term, long-term, and event parking. It once housed a full
+application, including white-lable UI, REST API for third party integration, and payment processor. Later it downsized
+the responsibilities to just managing inventory (parking spot availability for given duration) and became the inventory
+management system for a global SOA.
 
 Prior to joining the global SOA, partners included such notable as the National Football League for Super Bowl XLIX.
 
-{{ figure(url="./CNP-parkmobile.png", alt="Parkmboile Click-N-Park homepage", width="40em") }}
+{{<figure url="./CNP-parkmobile.png" alt="Parkmboile Click-N-Park homepage" width="40em"/>}}
 
 ## Platform
 
@@ -36,5 +39,5 @@ Prior to joining the global SOA, partners included such notable as the National 
 
 - Automated tests largely data-driven, resulting in edge-cases being discovered regularly
 - Full automated test suite took as few as 45 minutes
-- Memory leaks with unknown source, requiring restarting web server and application on each server as often as every hour, in a rolling fashion
-
+- Memory leaks with unknown source, requiring restarting web server and application on each server as often as every
+  hour, in a rolling fashion

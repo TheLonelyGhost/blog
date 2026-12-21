@@ -15,7 +15,7 @@
 	<p class="subtitle">{% if page.extra.organization %}{{ page.extra.organization }}{% endif %}</p>
 	<p class="level">
 		<span class="level-left">
-			<!-- <span class="level-item icon-text"><span class="icon"><i class="bx bx-calendar-alt"></i></span> <span>Posted {{ macros::date(page_date=page.date, fmt="%-d %b %Y", classes="relative") }}</span></span> -->
+			<!-- <span class="level-item icon-text"><span class="icon"><i class="bx bx-calendar-alt"></i></span> <span>Posted {{<date page_date={page.date} fmt="%-d %b %Y" classes="relative"/>}}</span></span> -->
 			<span class="level-item icon-text"><span class="icon"><i class="bx bx-book"></i></span> <span>{{ page.word_count }} words</span></span>
 			<span class="level-item icon-text"><span class="icon"><i class="bx bx-timer"></i></span> <span>{{ page.reading_time }} minute read</span></span>
 		</span>
@@ -25,5 +25,5 @@
 {{ page.content | safe }}
 </article>
 
-{% include "bio.html" ignore missing %}
+{% include "bio.html" %}
 {% endblock content %}

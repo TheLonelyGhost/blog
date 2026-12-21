@@ -18,14 +18,17 @@
 	<p class="subtitle">{{ page.extra.subtitle }}</p>
 	{%- endif -%}
 	<ul class="meta">
-		<li class="icon-text"><span class="icon"><i class="bx bx-calendar-alt"></i></span> <span>Posted {{ macros::date(page_date=page.date, fmt="%-d %b %Y", classes="relative") }}</span></li>
+		<li class="icon-text"><span class="icon"><i class="bx bx-calendar-alt"></i></span> <span>Posted {{<date page_date={page.date} fmt="%-d %b %Y" classes="relative"/>}}</span></li>
 		<li class="icon-text"><span class="icon"><i class="bx bx-book"></i></span> <span>{{ page.word_count }} words</span></li>
 		<li class="icon-text"><span class="icon"><i class="bx bx-timer"></i></span> <span>{{ page.reading_time }} minute read</span></li>
 	</ul>
 </header>
 <article class="content is-clearfix">
-	{{ macros::format_content(resource=page) | safe }}
+	{%- set toc_html %}{{<toc items={page.toc} depth={page.extra.toc_depth or 2}/>}}{% endset %}
+	{%- set raw %}{{ page.content | safe }}{% endset %}
+	{%- set content = raw | replace(from="<!-- toc -->", to=toc_html) %}
+	{{ content | safe }}
 </article>
 
-{% include "bio.html" ignore missing %}
+{% include "bio.html" %}
 {% endblock content %}

@@ -7,15 +7,17 @@ date = "2001-09-11T00:00:00Z"
 organization = "Armada Football Club"
 +++
 
-{% figure(url="./computer-tool.svg", alt="Computer with wrench in front of it (decorative)", width="20em") %}
+{% <figure url="./computer-tool.svg" alt="Computer with wrench in front of it (decorative)" width="20em"> %}
 (Credit: [Lukasz Adam](https://lukaszadam.com/illustrations))
-{% end %}
+{% </figure> %}
 
-Pipe data from [Veritix] ticketing system (via their XML API) into Salesforce for Business Intelligence analysis. Includes custom mapping of data across multiple Salesforce objects, atomic updates, and logging of successes and failures for later review.
+Pipe data from [Veritix] ticketing system (via their XML API) into Salesforce for Business Intelligence analysis.
+Includes custom mapping of data across multiple Salesforce objects, atomic updates, and logging of successes and
+failures for later review.
 
-{{ figure(url="./veritix_logo.png", alt="Veritix Logo", width="40em") }}
+{{<figure url="./veritix_logo.png" alt="Veritix Logo" width="40em"/>}}
 
-[Veritix]: #
+[Veritix]: https://www.veritix.com/
 
 ## Platform
 

@@ -7,11 +7,12 @@ date = "2001-09-11T00:00:00Z"
 # organization = "[redacted]"
 +++
 
-{% figure(url="./tests-well.svg", width="40em", height="10em") %}
+{% <figure url="./tests-well.svg" width="40em" height="10em"> %}
 (Credit: [Lukasz Adam](https://lukaszadam.com/illustrations))
-{% end %}
+{% </figure> %}
 
-A browser extension commissioned to scrape data from Hardware Inventory System _A_, query Hardware Inventory System _B_ with that data, and inject the content from _B_ back into the web interface for _A_.
+A browser extension commissioned to scrape data from Hardware Inventory System _A_, query Hardware Inventory System _B_
+with that data, and inject the content from _B_ back into the web interface for _A_.
 
 ## Platform
 
@@ -31,4 +32,5 @@ A browser extension commissioned to scrape data from Hardware Inventory System _
 
 ## Obstacles
 
-- A necessary CORS header was missing from the HTTP API response, making in-browser communication impossible without using a browser extension.
+- A necessary CORS header was missing from the HTTP API response, making in-browser communication impossible without
+  using a browser extension.

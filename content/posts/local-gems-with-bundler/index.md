@@ -22,7 +22,7 @@ $ bundle config local.some_gem "$(realpath ../my-dev-snapshot)"
 This will allow your `Gemfile` to remain pristine without the `path: '../foo'`
 hacks so others can set their own path to the gem source directory.
 
-## Caveats:
+## Caveats
 
 The gem, in this case `some_gem`, must be pointed at a git repository. In this
 case, it would need to be:

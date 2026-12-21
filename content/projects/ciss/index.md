@@ -12,13 +12,15 @@ A web service, secured via mTLS, to abstract security tools. The service impleme
 1. Pipeline Integrations
 2. Protected Actions
 
-Pipeline integrations simplify changes in security tooling, allowing longer-term changes allow tools to be easily trialed against the full scale of enterprise applications, without impacting existing pipelines. Rapid changes allow overnight pivots with no impact to application build pipelines.
+Pipeline integrations simplify changes in security tooling, allowing longer-term changes allow tools to be easily
+trialed against the full scale of enterprise applications, without impacting existing pipelines. Rapid changes allow
+overnight pivots with no impact to application build pipelines.
 
 Protected actions make low-risk changes, requiring powerful credentials, accessible within safe operating parameters.
 
-{% figure(url="./continuous-integration.png", alt="Continuous Integration", width="40em", class="bg-white") %}
+{% <figure url="./continuous-integration.png" alt="Continuous Integration" width="40em" class="bg-white"> %}
 (Credit: [gitlab.com](https://about.gitlab.com/solutions/continuous-integration/))
-{% end %}
+{% </figure> %}
 
 <!--
 <figure style="background: #EEE; border-radius: 3px; padding: 0.5em;">
@@ -44,9 +46,13 @@ Protected actions make low-risk changes, requiring powerful credentials, accessi
 
 ## Obstacles
 
-- Early investment in Tekton Pipelines lead to many breaking changes (e.g., `ClusterTask` kind &rarr; Cluster Resolver for namespaced `Task`).
-- Tekton Pipelines documentation seemed comprehensive, but the team often had to read Tekton Pipeline operator source code to troubleshoot problems.
+- Early investment in Tekton Pipelines lead to many breaking changes (e.g., `ClusterTask` kind &rarr; Cluster Resolver
+  for namespaced `Task`).
+- Tekton Pipelines documentation seemed comprehensive, but the team often had to read Tekton Pipeline operator source
+  code to troubleshoot problems.
 - Running own k8s cluster led to more time spent on infrastructure concerns than the application.
-- Mutual TLS is not often used as a source of identity, requiring iterations just to decide how to map X.509 attributes to RBAC/ABAC paradigm.
+- Mutual TLS is not often used as a source of identity, requiring iterations just to decide how to map X.509 attributes
+  to RBAC/ABAC paradigm.
 - Many load balancers require explicit overrides to support TCP Passthru behavior for mutual TLS identity.
-- Security tools often require elevated privileges (e.g., `privileged: true` pods or access to Docker daemon). Support for running within secure CI/CD systems seemed an afterthought.
+- Security tools often require elevated privileges (e.g., `privileged: true` pods or access to Docker daemon). Support
+  for running within secure CI/CD systems seemed an afterthought.
