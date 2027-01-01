@@ -36,7 +36,7 @@ jobs:
       #       ${{ runner.os }}-hugomod-
 
       - name: Lint
-        uses: rvben/rumdl@205caedb219a954402c061503bf9402bf0d90d8b # v0.4.3
+        uses: rvben/rumdl@fd5cb6dbca46cf91637c55567dbda6bfcdc20b06 # v0.4.4
         with:
           version: "0.4.3"
           command: fmt-check
